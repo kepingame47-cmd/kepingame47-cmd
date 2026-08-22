@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 Saya adalah content kreator dan web developer 
 
 
